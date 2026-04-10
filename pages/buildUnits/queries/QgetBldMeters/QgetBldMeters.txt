@@ -1,0 +1,1 @@
+select bmtr_ID,bmtr_name,bmtr_code,bmtr_address from db_buildingMeters where sbj_ID ={{appsmith.store.selectedBldID}}::integer;

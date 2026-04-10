@@ -1,0 +1,1 @@
+INSERT INTO hybrismeter.loo_uiusemodes ("tb_info","um_acron","um_description","um_facilited","um_permember") VALUES ('{{(Table1.newRow || {}).tb_info}}','{{(Table1.newRow || {}).um_acron}}','{{(Table1.newRow || {}).um_description}}','{{(Table1.newRow || {}).um_facilited}}','{{(Table1.newRow || {}).um_permember}}')

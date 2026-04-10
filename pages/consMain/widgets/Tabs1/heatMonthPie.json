@@ -1,0 +1,124 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "allowScroll": false,
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 40,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "chartData": {
+    "b3embb2dje": {
+      "data": [
+        {
+          "x": "Product1",
+          "y": 20000
+        },
+        {
+          "x": "Product2",
+          "y": 22000
+        },
+        {
+          "x": "Product3",
+          "y": 32000
+        }
+      ],
+      "seriesName": "2023"
+    }
+  },
+  "chartName": "Sales Report",
+  "chartType": "CUSTOM_ECHART",
+  "customEChartConfig": "{{ ((chartType) => ( \noption = {\n  tooltip: {\n    trigger: 'item'\n  },\n  legend: {\n    orient: 'vertical',\n    right: '5%',\n    top: 'center',\n    align: 'left',\n    textStyle: {\n      rich: {\n        default: {\n          fontStyle: 'normal'\n        },\n        italic: {\n          fontStyle: 'italic'\n        }\n      }\n    },\n    formatter: function (name) {\n      if (name === 'Acqua Calda Sanitaria') {\n        return '{italic|' + name + '}';\n      } else {\n        return '{default|' + name + '}';\n      }\n    }\n  },\n  series: [\n    {\n      name: 'Calore mensile',\n      type: 'pie',\n      radius: ['40%', '70%'],\n      center: ['33%', '50%'],\n      avoidLabelOverlap: true,\n      itemStyle: {\n        borderRadius: 10,\n        borderColor: '#fff',\n        borderWidth: 2\n      },\n      label: {\n        show: true,\n        position: 'outside',\n        alignTo: 'none',\n        formatter: '{c}',\n        fontSize: 14\n      },\n      labelLine: {\n        show: true,\n        length: 15,\n        length2: 10,\n        smooth: false\n      },\n      emphasis: {\n        label: {\n          show: true,\n          fontSize: 40,\n          fontWeight: 'bold'\n        }\n      },\n      data: [\n        { value: 200, name: 'Bagno' },\n        { value: 1048, name: 'Sala' },\n        { value: 735, name: 'Ingresso' },\n        { value: 580, name: 'Cucina' },\n        { value: 484, name: 'Camera matrimoniale' },\n        { value: 300, name: 'Cameretta' },\n        {\n          value: 1215,\n          name: 'Acqua Calda Sanitaria',\n          itemStyle: {\n            color: '#000000'\n          },\n          label: {\n            fontStyle: 'italic'\n          }\n        }\n      ]\n    }\n  ],\n  graphic: {\n    elements: [\n      {\n        type: 'group',\n        left: '33%',\n        top: '50%',\n        bounding: 'raw',\n        children: [\n          {\n            type: 'text',\n            style: {\n              text: '4572',\n              fontSize: 32,\n              fontWeight: 'bold',\n              fill: '#1e3a8a',\n              textAlign: 'center',\n              textVerticalAlign: 'middle'\n            },\n            position: [0, 0]\n          }\n        ]\n      }\n    ]\n  }\n}\n\n))(heatMonthPie.chartType) }}",
+  "customFusionChartConfig": {
+    "dataSource": {
+      "chart": {
+        "alignCaptionWithCanvas": 1,
+        "canvasPadding": "0",
+        "caption": "Sales Report",
+        "captionAlignment": "center",
+        "captionFontColor": "#231F20",
+        "captionFontSize": "24",
+        "captionPadding": "20",
+        "chartBottomMargin": "10",
+        "chartLeftMargin": "20",
+        "chartRightMargin": "40",
+        "chartTopMargin": "10",
+        "labelFontColor": "#716e6e",
+        "labelFontSize": "12",
+        "legendIconAlpha": "100",
+        "legendIconBgAlpha": "100",
+        "legendIconSides": "4",
+        "legendPosition": "top",
+        "theme": "fusion",
+        "xAxisName": "Product Line",
+        "xAxisNameFontColor": "#716e6e",
+        "xAxisNameFontSize": "14",
+        "yAxisName": "Revenue($)",
+        "yAxisNameFontColor": "#716e6e",
+        "yAxisNameFontSize": "14",
+        "yAxisValueFontColor": "#716e6e",
+        "yAxisValueFontSize": "12"
+      },
+      "data": [
+        {
+          "label": "Product1",
+          "value": 20000
+        },
+        {
+          "label": "Product2",
+          "value": 22000
+        },
+        {
+          "label": "Product3",
+          "value": 32000
+        }
+      ]
+    },
+    "type": "column2d"
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "customEChartConfig"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "057cpgpyzc",
+  "labelOrientation": "auto",
+  "leftColumn": 2,
+  "minWidth": 450,
+  "mobileBottomRow": 37,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 22,
+  "mobileTopRow": 5,
+  "needsErrorInfo": true,
+  "originalBottomRow": 37,
+  "originalTopRow": 5,
+  "parentColumnSpace": 15.78466796875,
+  "parentId": "x7sc7l4rby",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 39,
+  "showDataPointLabel": false,
+  "topRow": 5,
+  "type": "CHART_WIDGET",
+  "version": 1,
+  "widgetId": "yyfmnkkq79",
+  "widgetName": "heatMonthPie",
+  "xAxisName": "Product Line",
+  "yAxisName": "Revenue($)"
+}

@@ -1,0 +1,36 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_9cf1e820-5159-4848-a10e-7a94c39cb89d",
+  "id": "buildUnits_JStable1",
+  "unpublishedCollection": {
+    "name": "JStable1",
+    "pageId": "buildUnits",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "primaryKey",
+        "value": "\"ui_id\""
+      },
+      {
+        "name": "selectedRow",
+        "value": "undefined"
+      },
+      {
+        "name": "clickedRow",
+        "value": "undefined"
+      },
+      {
+        "name": "isNewRow",
+        "value": "false"
+      },
+      {
+        "name": "isEdited",
+        "value": "false"
+      },
+      {
+        "name": "modifHidFields",
+        "value": "{}"
+      }
+    ]
+  }
+}

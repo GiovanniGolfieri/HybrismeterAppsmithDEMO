@@ -1,0 +1,1 @@
+select id as value, description as label from loo_allmodservcosts;

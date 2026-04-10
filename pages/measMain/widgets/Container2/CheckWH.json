@@ -1,0 +1,73 @@
+{
+  "accentColor": "#7f1d1d",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 11,
+  "defaultSelectedValues": "{{JSedit.WHmeters.map(item => item.value)}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "options"
+    },
+    {
+      "key": "defaultSelectedValues"
+    },
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicPropertyPathList": [
+    {
+      "key": "options"
+    },
+    {
+      "key": "onSelectionChange"
+    },
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onSelectionChange"
+    }
+  ],
+  "flexVerticalAlignment": "start",
+  "isDisabled": false,
+  "isInline": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": "{{ JSedit.WHmeters && JSedit.WHmeters.length > 0 }}",
+  "key": "o1z26eac5v",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Calda",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 32,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 10,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 22,
+  "mobileTopRow": 4,
+  "needsErrorInfo": false,
+  "onSelectionChange": "{{JSedit.getWaterMeasures()}}",
+  "optionAlignment": "flex-start",
+  "options": "{{JSedit.WHmeters}}\n",
+  "originalBottomRow": 8,
+  "originalTopRow": 4,
+  "parentColumnSpace": 7.80859375,
+  "parentId": "wlmoyymbzs",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 64,
+  "topRow": 4,
+  "type": "CHECKBOX_GROUP_WIDGET",
+  "version": 2,
+  "widgetId": "rfzmy4rpdb",
+  "widgetName": "CheckWH"
+}

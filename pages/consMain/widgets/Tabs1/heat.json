@@ -1,0 +1,124 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "allowScroll": false,
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 93,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "chartData": {
+    "rl6qhl4x7x": {
+      "data": [
+        {
+          "x": "Product1",
+          "y": 20000
+        },
+        {
+          "x": "Product2",
+          "y": 22000
+        },
+        {
+          "x": "Product3",
+          "y": 32000
+        }
+      ],
+      "seriesName": "2023"
+    }
+  },
+  "chartName": "Sales Report",
+  "chartType": "CUSTOM_ECHART",
+  "customEChartConfig": "{{ ((chartType) => ( \nposList = [\n  'left',\n  'right',\n  'top',\n  'bottom',\n  'inside',\n  'insideTop',\n  'insideLeft',\n  'insideRight',\n  'insideBottom',\n  'insideTopLeft',\n  'insideTopRight',\n  'insideBottomLeft',\n  'insideBottomRight'\n],\nheat.configParameters = {\n  rotate: {\n    min: -90,\n    max: 90\n  },\n  align: {\n    options: {\n      left: 'left',\n      center: 'center',\n      right: 'right'\n    }\n  },\n  verticalAlign: {\n    options: {\n      top: 'top',\n      middle: 'middle',\n      bottom: 'bottom'\n    }\n  },\n  position: {\n    options: posList.reduce(function (map, pos) {\n      map[pos] = pos;\n      return map;\n    }, {})\n  },\n  distance: {\n    min: 0,\n    max: 100\n  }\n},\nheat.config = {\n  rotate: 0,\n  align: 'center',\n  verticalAlign: 'top',\n  position: 'insideTop',\n  distance: 10,\n  onChange: function () {\n    const labelOption = {\n      rotate: heat.config.rotate,\n      align: heat.config.align,\n      verticalAlign: heat.config.verticalAlign,\n      position: heat.config.position,\n      distance: heat.config.distance\n    };\n    myChart.setOption({\n      series: Array(6).fill({}).map(() => ({ label: labelOption }))\n    });\n  }\n},\nlabelOption = {\n  show: true,\n  position: 'inside',         // centrato dentro la barra\n  align: 'center',\n  verticalAlign: 'middle',\n  rotate: heat.config.rotate,\n  formatter: '{c}',\n  fontSize: 12,\n  rich: {\n    val: {}\n  }\n},\noption = {\n  tooltip: {\n    trigger: 'axis',\n    axisPointer: {\n      type: 'shadow'\n    }\n  },\n  grid: {\n    left: '5%',\n    right: '5%'\n  },\n  legend: {\n    data: ['Bagno', 'Sala', 'Ingresso', 'Cucina', 'Camera matrimoniale', 'Cameretta']\n  },\n  toolbox: {\n    show: true,\n    orient: 'vertical',\n    right: '1%',\n    top: 'center',\n    feature: {\n      mark: { show: true },\n      dataView: { show: true, readOnly: true, title: 'Visualizza dati', lang: ['Tabella dati', 'Chiudi'] },\n      magicType: { \n        show: true, \n        type: ['tiled','stack'], \n        title: { tiled: 'Separa', stack: 'Impila', }\n      },\n      restore: { show: true, title: 'Ricarica' },\n      saveAsImage: { show: true, title: 'Scarica immagine' }\n    }\n  },\n  xAxis: [\n    {\n      type: 'category',\n      axisTick: { show: false },\n      data: ['OTT', 'NOV', 'DIC', 'GEN', 'FEB', 'MAR', 'APR'],\n      axisLabel: {\n        formatter: function (value, index) {\n          const totali = [860, 942, 896, 924, 740, 890, 827];\n          return `{month|${value}}\\n[ {total|${totali[index]}} ]`;\n        },\n        rich: {\n          month: {\n            fontWeight: 'normal'\n          },\n          total: {\n            color: '#1e3a8a',\n            fontWeight: 'bold'\n          }\n        }\n      }\n    }\n  ],\n  yAxis: [\n    {\n      type: 'value'\n    }\n  ],\n  series: [\n    {\n      name: 'Bagno',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [120, 132, 101, 134, 90, 82, 91]\n    },\n    {\n      name: 'Sala',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [220, 182, 191, 234, 190, 290, 232]\n    },\n    {\n      name: 'Ingresso',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [150, 232, 201, 154, 120, 182, 111]\n    },\n    {\n      name: 'Cucina',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [180, 122, 131, 164, 110, 102, 141]\n    },\n    {\n      name: 'Camera matrimoniale',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [90, 132, 151, 124, 100, 112, 131]\n    },\n    {\n      name: 'Cameretta',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [100, 142, 121, 114, 130, 122, 121]\n    }\n  ]\n}\n))(heat.chartType) }}",
+  "customFusionChartConfig": {
+    "dataSource": {
+      "chart": {
+        "alignCaptionWithCanvas": 1,
+        "canvasPadding": "0",
+        "caption": "Sales Report",
+        "captionAlignment": "center",
+        "captionFontColor": "#231F20",
+        "captionFontSize": "24",
+        "captionPadding": "20",
+        "chartBottomMargin": "10",
+        "chartLeftMargin": "20",
+        "chartRightMargin": "40",
+        "chartTopMargin": "10",
+        "labelFontColor": "#716e6e",
+        "labelFontSize": "12",
+        "legendIconAlpha": "100",
+        "legendIconBgAlpha": "100",
+        "legendIconSides": "4",
+        "legendPosition": "top",
+        "theme": "fusion",
+        "xAxisName": "Product Line",
+        "xAxisNameFontColor": "#716e6e",
+        "xAxisNameFontSize": "14",
+        "yAxisName": "Revenue($)",
+        "yAxisNameFontColor": "#716e6e",
+        "yAxisNameFontSize": "14",
+        "yAxisValueFontColor": "#716e6e",
+        "yAxisValueFontSize": "12"
+      },
+      "data": [
+        {
+          "label": "Product1",
+          "value": 20000
+        },
+        {
+          "label": "Product2",
+          "value": 22000
+        },
+        {
+          "label": "Product3",
+          "value": 32000
+        }
+      ]
+    },
+    "type": "column2d"
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "customEChartConfig"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "syt1jzorml",
+  "labelOrientation": "auto",
+  "leftColumn": 0,
+  "minWidth": 450,
+  "mobileBottomRow": 34,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 18,
+  "mobileTopRow": 2,
+  "needsErrorInfo": true,
+  "originalBottomRow": 78,
+  "originalTopRow": 46,
+  "parentColumnSpace": 17.3125,
+  "parentId": "x7sc7l4rby",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 63,
+  "showDataPointLabel": false,
+  "topRow": 51,
+  "type": "CHART_WIDGET",
+  "version": 1,
+  "widgetId": "75rbd9ket9",
+  "widgetName": "heat",
+  "xAxisName": "Product Line",
+  "yAxisName": "Revenue($)"
+}

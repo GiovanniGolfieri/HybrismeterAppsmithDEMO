@@ -1,0 +1,3 @@
+SELECT distinct sbj_lastName as label, sbj_ID as value
+	from db_subjects join db_users using (sbj_ID) join rel_userGroup using (sbj_ID)
+	where grp_ID =8;

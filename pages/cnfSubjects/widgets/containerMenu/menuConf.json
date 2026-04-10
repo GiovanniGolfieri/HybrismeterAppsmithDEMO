@@ -1,0 +1,233 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 5,
+  "boxShadow": "none",
+  "buttonVariant": "TERTIARY",
+  "childStylesheet": {
+    "button": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButtonhj3u7ldsxv.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.isVisible"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "groupButtons.groupButtonhj3u7ldsxv.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonpbhnubxldp.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton1ykg40kvyd.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton1ykg40kvyd.menuItems.menuItem194karfng2.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItemhfenqasew9.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItemielnb2wxj3.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItemowd7xwnmsm.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItemn7hpdan2h3.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItemsgu3k2l64p.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItem52oujqd1j0.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItem1shkmbsbox.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.isVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "groupButtons.groupButtonhj3u7ldsxv.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItemhfenqasew9.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItemielnb2wxj3.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItemowd7xwnmsm.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItemn7hpdan2h3.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItemsgu3k2l64p.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItem52oujqd1j0.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonw285l6wn2x.menuItems.menuItem1shkmbsbox.onClick"
+    }
+  ],
+  "groupButtons": {
+    "groupButtonhj3u7ldsxv": {
+      "buttonColor": "#d4d4d8",
+      "buttonType": "SIMPLE",
+      "iconName": "warning-sign",
+      "id": "groupButtonhj3u7ldsxv",
+      "index": 0,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": true,
+      "itemType": "BUTTON",
+      "label": "",
+      "menuItems": {
+        "menuItemxxez6c8rv6": {
+          "iconAlign": "left",
+          "iconName": "log-out",
+          "id": "menuItemxxez6c8rv6",
+          "index": 0,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "",
+          "widgetId": "wnswl26vjb"
+        }
+      },
+      "onClick": "{{navigateTo('Alerts', {}, 'SAME_WINDOW');\nstoreValue('selectedButton', 'Alerts');}}",
+      "placement": "START",
+      "variant": "filled",
+      "widgetId": "552cfolyaq"
+    },
+    "groupButtonw285l6wn2x": {
+      "buttonColor": "#b0b0b0",
+      "buttonType": "MENU",
+      "iconName": "cog",
+      "id": "groupButtonw285l6wn2x",
+      "index": 1,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": "{{(appsmith.store.grants & 0x10000000) >0 }}",
+      "itemType": "BUTTON",
+      "label": "",
+      "menuItems": {
+        "menuItem1shkmbsbox": {
+          "iconName": "th",
+          "id": "menuItem1shkmbsbox",
+          "index": 5,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Mod. lettura in bolletta",
+          "onClick": "{{storeValue('selectedButton', 'cnfDetectModes').then(() => { navigateTo('cnfDetectModes', {}, 'SAME_WINDOW');\n});}}",
+          "widgetId": "6v8ycdhzyr"
+        },
+        "menuItem52oujqd1j0": {
+          "iconAlign": "left",
+          "iconName": "data-lineage",
+          "id": "menuItem52oujqd1j0",
+          "index": 3,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Destnazioni uso UI",
+          "onClick": "{{storeValue('selectedButton', 'cnfUnitUse').then(() => { navigateTo('cnfUnitUse', {}, 'SAME_WINDOW');\n});}}",
+          "widgetId": "td7n110icy"
+        },
+        "menuItemhfenqasew9": {
+          "iconAlign": "left",
+          "iconName": "globe",
+          "id": "menuItemhfenqasew9",
+          "index": 0,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Soggetti",
+          "onClick": "{{storeValue('selectedButton', 'cnfSubjects').then(() => {\n  navigateTo('cnfSubjects', {}, 'SAME_WINDOW');\n});}}",
+          "widgetId": "aoxg4mii9d"
+        },
+        "menuItemielnb2wxj3": {
+          "iconAlign": "left",
+          "iconName": "people",
+          "id": "menuItemielnb2wxj3",
+          "index": 1,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Utenti e gruppi",
+          "onClick": "{{storeValue('selectedButton', 'cnfUserGroups').then(() => {\n  navigateTo('cnfUserGroups', {}, 'SAME_WINDOW');\n});}}",
+          "widgetId": "sx0uaxdjav"
+        },
+        "menuItemn7hpdan2h3": {
+          "iconAlign": "left",
+          "iconName": "th",
+          "id": "menuItemn7hpdan2h3",
+          "index": 4,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Mod. ripartizione",
+          "onClick": "{{storeValue('selectedButton', 'cnfAllocModes').then(() => { navigateTo('cnfAllocModes', {}, 'SAME_WINDOW');\n});}}",
+          "widgetId": "uvnwx1i65w"
+        },
+        "menuItemowd7xwnmsm": {
+          "iconName": "mugshot",
+          "id": "menuItemowd7xwnmsm",
+          "index": 2,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Amministratori",
+          "onClick": "{{storeValue('selectedButton', 'cnfAdministrators').then(() => { navigateTo('cnfAdministrators', {}, 'SAME_WINDOW');\n});}}",
+          "widgetId": "s9oib1tvys"
+        },
+        "menuItemsgu3k2l64p": {
+          "iconAlign": "left",
+          "iconName": "film",
+          "id": "menuItemsgu3k2l64p",
+          "index": 6,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Modelli misuratori",
+          "onClick": "{{storeValue('selectedButton', 'cnfMeterModels').then(() => { navigateTo('cnfMeterModels', {}, 'SAME_WINDOW');\n});}}",
+          "widgetId": "elsbxiu7nb"
+        }
+      },
+      "placement": "START",
+      "variant": "filled",
+      "widgetId": "pg0rr06unq"
+    }
+  },
+  "isCanvas": false,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "odvcc2pj2w",
+  "leftColumn": 56,
+  "minWidth": 450,
+  "mobileBottomRow": 4,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 24,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "orientation": "horizontal",
+  "parentColumnSpace": 16.03125,
+  "parentId": "xxvyba3v1k",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 61,
+  "topRow": 0,
+  "type": "BUTTON_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "fmo1og0v8e",
+  "widgetName": "menuConf"
+}

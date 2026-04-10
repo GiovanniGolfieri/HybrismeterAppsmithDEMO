@@ -1,0 +1,1 @@
+SELECT dbSetBuildingHead({{appsmith.store.user}}, {{this.params.p_body}}); 

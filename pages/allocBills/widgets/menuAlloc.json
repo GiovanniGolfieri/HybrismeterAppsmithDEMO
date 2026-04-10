@@ -1,0 +1,168 @@
+{
+  "animateLoading": false,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}};\nfont-size: 15px;",
+  "bottomRow": 32,
+  "boxShadow": "none",
+  "buttonVariant": "TERTIARY",
+  "childStylesheet": {
+    "button": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonld4unii0n3.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton2.buttonColor"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "groupButtons.groupButton1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton1.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.menuItems.menuItemtz9qlrmw0f.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.menuItems.menuItemw44ra965sa.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton2.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonld4unii0n3.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonld4unii0n3.buttonColor"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.menuItems.menuItemw44ra965sa.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.menuItems.menuItemtz9qlrmw0f.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonld4unii0n3.onClick"
+    }
+  ],
+  "groupButtons": {
+    "groupButton2": {
+      "buttonColor": "{{ appsmith.store.selectedButton2 === 'allocNew' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "SIMPLE",
+      "iconAlign": "right",
+      "iconName": "add",
+      "id": "groupButton2",
+      "index": 0,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Nuovo",
+      "menuItems": {},
+      "onClick": "{{storeValue('selectedButton2', 'allocNew').then(() => {  navigateTo('allocNew', {}, 'SAME_WINDOW');\n});}}/",
+      "placement": "CENTER",
+      "widgetId": ""
+    },
+    "groupButtonh13yx9hukw": {
+      "buttonColor": "{{ appsmith.store.selectedButton2 === 'allocSet' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "MENU",
+      "iconAlign": "right",
+      "iconName": "list",
+      "id": "groupButtonh13yx9hukw",
+      "index": 2,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": true,
+      "itemType": "BUTTON",
+      "label": "Impostazioni",
+      "menuItems": {
+        "menuItemtz9qlrmw0f": {
+          "iconAlign": "right",
+          "id": "menuItemtz9qlrmw0f",
+          "index": 0,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Bacini tariffari e comuni",
+          "onClick": "{{storeValue('selectedButton2', 'allocSet').then(() => {  navigateTo('allocBasins', {}, 'SAME_WINDOW');\n});}}",
+          "widgetId": "3ktx9t711v"
+        },
+        "menuItemw44ra965sa": {
+          "iconAlign": "right",
+          "id": "menuItemw44ra965sa",
+          "index": 1,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Tariffe acqua",
+          "onClick": "{{storeValue('selectedButton2', 'allocSet').then(() => {  navigateTo('allocTariff', {}, 'SAME_WINDOW');\n});}}",
+          "widgetId": "n7edgipkqy"
+        }
+      },
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "b5o1xp7b0h"
+    },
+    "groupButtonld4unii0n3": {
+      "buttonColor": "{{ appsmith.store.selectedButton2 === 'allocBills' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "SIMPLE",
+      "iconAlign": "right",
+      "iconName": "th-list",
+      "id": "groupButtonld4unii0n3",
+      "index": 1,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": true,
+      "itemType": "BUTTON",
+      "label": "Bollette acqua",
+      "menuItems": {},
+      "onClick": "{{storeValue('selectedButton2', 'allocBills').then(() => {  navigateTo('allocBills', {}, 'SAME_WINDOW');\n});}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "f4onwk93yl"
+    }
+  },
+  "isCanvas": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "0p7vl456xb",
+  "leftColumn": 1,
+  "minWidth": 450,
+  "mobileBottomRow": 40,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 13,
+  "mobileTopRow": 36,
+  "needsErrorInfo": false,
+  "orientation": "vertical",
+  "parentColumnSpace": 14.203125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 9,
+  "topRow": 9,
+  "type": "BUTTON_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "16rrxswxl1",
+  "widgetName": "menuAlloc"
+}

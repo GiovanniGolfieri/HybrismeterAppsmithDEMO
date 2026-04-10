@@ -1,0 +1,1 @@
+select dbGetUnitSubject ({{appsmith.store.user}}, '{{this.params.p_body}}')

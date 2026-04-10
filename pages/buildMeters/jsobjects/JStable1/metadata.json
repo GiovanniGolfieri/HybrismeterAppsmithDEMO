@@ -1,0 +1,36 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_95840a94-3b1d-4d87-a9fb-17e57069f045",
+  "id": "buildMeters_JStable1",
+  "unpublishedCollection": {
+    "name": "JStable1",
+    "pageId": "buildMeters",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "primaryKey",
+        "value": "\"mtr_id\""
+      },
+      {
+        "name": "selectedRow",
+        "value": "undefined"
+      },
+      {
+        "name": "clickedRow",
+        "value": "undefined"
+      },
+      {
+        "name": "isNewRow",
+        "value": "false"
+      },
+      {
+        "name": "isEdited",
+        "value": "false"
+      },
+      {
+        "name": "modifHidFields",
+        "value": "{}"
+      }
+    ]
+  }
+}

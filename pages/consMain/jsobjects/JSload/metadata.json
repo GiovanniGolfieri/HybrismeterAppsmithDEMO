@@ -1,0 +1,24 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_8b4a2ac8-24c8-4988-b059-003ab0fae897",
+  "id": "consMain_JSload",
+  "unpublishedCollection": {
+    "name": "JSload",
+    "pageId": "consMain",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "UIcount",
+        "value": "-1"
+      },
+      {
+        "name": "UIdata",
+        "value": "[]"
+      },
+      {
+        "name": "selectedUIIndex",
+        "value": "-1"
+      }
+    ]
+  }
+}

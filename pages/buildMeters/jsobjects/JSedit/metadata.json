@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_6409a8c3-a402-4dad-943a-195f6c5e865f",
+  "id": "buildMeters_JSedit",
+  "unpublishedCollection": {
+    "name": "JSedit",
+    "pageId": "buildMeters",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "editEnable",
+        "value": "(appsmith.store.grants & 0x00020000) > 0"
+      },
+      {
+        "name": "insertEnable",
+        "value": "(appsmith.store.grants & 0x00040000) > 0"
+      }
+    ]
+  }
+}

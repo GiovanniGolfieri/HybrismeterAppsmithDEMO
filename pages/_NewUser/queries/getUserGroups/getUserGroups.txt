@@ -1,0 +1,1 @@
+SELECT dbGetUserGroups({{ appsmith.store.userID }});

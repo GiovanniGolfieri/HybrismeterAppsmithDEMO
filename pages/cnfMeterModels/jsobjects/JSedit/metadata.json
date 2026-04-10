@@ -1,0 +1,36 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_711cf54d-aa9b-416b-8f43-5805d8308da1",
+  "id": "cnfMeterModels_JSedit",
+  "unpublishedCollection": {
+    "name": "JSedit",
+    "pageId": "cnfMeterModels",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "editEnable",
+        "value": "(appsmith.store.grants & 0x400) > 0"
+      },
+      {
+        "name": "insertEnable",
+        "value": "(appsmith.store.grants & 0x800) > 0"
+      },
+      {
+        "name": "primaryKey",
+        "value": "\"typ_id\""
+      },
+      {
+        "name": "selectedRow",
+        "value": "undefined"
+      },
+      {
+        "name": "clickedRow",
+        "value": "undefined"
+      },
+      {
+        "name": "isNewRow",
+        "value": "false"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_fe77e7da-e5b0-4f52-914f-41e558518f02",
+  "id": "buildMain_JSeditDet",
+  "unpublishedCollection": {
+    "name": "JSeditDet",
+    "pageId": "buildMain",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "detRow",
+        "value": "{}"
+      },
+      {
+        "name": "isEditing",
+        "value": "false"
+      }
+    ]
+  }
+}

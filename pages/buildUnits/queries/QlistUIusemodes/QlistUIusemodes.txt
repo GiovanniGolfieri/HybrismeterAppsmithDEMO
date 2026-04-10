@@ -1,0 +1,1 @@
+select um_id,um_description,um_facilited,um_permember from loo_uiUseModes;

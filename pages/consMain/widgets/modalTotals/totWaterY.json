@@ -1,0 +1,125 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "allowScroll": false,
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 70,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "chartData": {
+    "usie7lyyy4": {
+      "data": [
+        {
+          "x": "Product1",
+          "y": 20000
+        },
+        {
+          "x": "Product2",
+          "y": 22000
+        },
+        {
+          "x": "Product3",
+          "y": 32000
+        }
+      ],
+      "seriesName": "2023"
+    }
+  },
+  "chartName": "Sales Report",
+  "chartType": "CUSTOM_ECHART",
+  "customEChartConfig": "{{ ((chartType) => ( \n  posList = [\n  'left',\n  'right',\n  'top',\n  'bottom',\n  'inside',\n  'insideTop',\n  'insideLeft',\n  'insideRight',\n  'insideBottom',\n  'insideTopLeft',\n  'insideTopRight',\n  'insideBottomLeft',\n  'insideBottomRight'\n],\ntotWaterY.configParameters = {\n  rotate: {\n    min: -90,\n    max: 90\n  },\n  align: {\n    options: {\n      left: 'left',\n      center: 'center',\n      right: 'right'\n    }\n  },\n  verticalAlign: {\n    options: {\n      top: 'top',\n      middle: 'middle',\n      bottom: 'bottom'\n    }\n  },\n  position: {\n    options: posList.reduce(function (map, pos) {\n      map[pos] = pos;\n      return map;\n    }, {})\n  },\n  distance: {\n    min: 0,\n    max: 100\n  }\n},\ntotWaterY.config = {\n  rotate: 0,\n  align: 'center',\n  verticalAlign: 'top',\n  position: 'insideTop',\n  distance: 10,\n  onChange: function () {\n    const labelOption = {\n      rotate: totWaterY.config.rotate,\n      align: totWaterY.config.align,\n      verticalAlign: totWaterY.config.verticalAlign,\n      position: totWaterY.config.position,\n      distance: totWaterY.config.distance\n    };\n    myChart.setOption({\n      series: [\n        {\n          label: labelOption\n        },\n        {\n          label: labelOption\n        },\n        {\n          label: labelOption          \n        }\n      ]\n    });\n  }\n},\nlabelOption = {\n  show: true,\n  position: 'inside',         // centrato dentro la barra\n  align: 'center',\n  verticalAlign: 'middle',\n  rotate: totWaterY.config.rotate,\n  formatter: '{c}',\n  fontSize: 12,\n  rich: {\n    val: {}\n  }\n},\noption = {\n  tooltip: {\n    trigger: 'axis',\n    axisPointer: {\n      type: 'shadow'\n    }\n  },\n  grid: {\n    left: '5%',\n    right: '5%'\n  },\n  legend: {\n    data: ['Acqua']\n  },\n  toolbox: {\n    show: true,\n    orient: 'vertical',\n    right: '1%',\n    top: 'center',\n    feature: {\n      mark: { show: true },\n      dataView: { show: true, readOnly: true, title: 'Visualizza dati', lang: ['Tabella dati', 'Chiudi'] },\n      magicType: { show: false, type: ['line', 'bar', 'stack'] },\n      restore: { show: true, title: 'Ricarica' },\n      saveAsImage: { show: true, title: 'Scarica immagine'  }\n    }\n  },\n  xAxis: [\n    {\n      type: 'category',\n      axisTick: { show: false },\n      data: ['2020', '2021', '2022', '2023', '2024', '2025']\n    }\n  ],\n  yAxis: [\n    {\n      type: 'value'\n    }\n  ],\n  series: [\n    {\n      name: 'Acqua',\n      type: 'bar',\n      stack: 'year',\n      barGap: 0,\n      label: labelOption,\n      color: '#1e3a8a',\n      emphasis: {\n        focus: 'series'\n      },\n      data: [0, 0, 3150, 3250, 2919, 3557]\n    }\n  ]  \n  }\n))(totWaterY.chartType) }}",
+  "customFusionChartConfig": {
+    "dataSource": {
+      "chart": {
+        "alignCaptionWithCanvas": 1,
+        "canvasPadding": "0",
+        "caption": "Sales Report",
+        "captionAlignment": "center",
+        "captionFontColor": "#231F20",
+        "captionFontSize": "24",
+        "captionPadding": "20",
+        "chartBottomMargin": "10",
+        "chartLeftMargin": "20",
+        "chartRightMargin": "40",
+        "chartTopMargin": "10",
+        "labelFontColor": "#716e6e",
+        "labelFontSize": "12",
+        "legendIconAlpha": "100",
+        "legendIconBgAlpha": "100",
+        "legendIconSides": "4",
+        "legendPosition": "top",
+        "theme": "fusion",
+        "xAxisName": "Product Line",
+        "xAxisNameFontColor": "#716e6e",
+        "xAxisNameFontSize": "14",
+        "yAxisName": "Revenue($)",
+        "yAxisNameFontColor": "#716e6e",
+        "yAxisNameFontSize": "14",
+        "yAxisValueFontColor": "#716e6e",
+        "yAxisValueFontSize": "12"
+      },
+      "data": [
+        {
+          "label": "Product1",
+          "value": 20000
+        },
+        {
+          "label": "Product2",
+          "value": 22000
+        },
+        {
+          "label": "Product3",
+          "value": 32000
+        }
+      ]
+    },
+    "type": "column2d"
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "customEChartConfig"
+    }
+  ],
+  "dynamicPropertyPathList": [],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "olwpd2afjv",
+  "labelOrientation": "auto",
+  "leftColumn": 0,
+  "minWidth": 450,
+  "mobileBottomRow": 65,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 24,
+  "mobileTopRow": 33,
+  "needsErrorInfo": true,
+  "originalBottomRow": 167,
+  "originalTopRow": 123,
+  "parentColumnSpace": 17.3125,
+  "parentId": "m0bj7vdyv2",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 31,
+  "showDataPointLabel": false,
+  "topRow": 49,
+  "type": "CHART_WIDGET",
+  "version": 1,
+  "widgetId": "yk5v3trmbk",
+  "widgetName": "totWaterY",
+  "xAxisName": "Product Line",
+  "yAxisName": "Revenue($)"
+}

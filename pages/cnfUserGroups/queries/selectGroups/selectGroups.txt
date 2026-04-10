@@ -1,0 +1,1 @@
+select grp_id as value, grp_description as label, grp_grants as grants from v_usergroups;

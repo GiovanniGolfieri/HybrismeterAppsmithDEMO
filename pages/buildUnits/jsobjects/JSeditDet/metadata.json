@@ -1,0 +1,24 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_b97437e4-9be3-485b-af4e-ad49cb13f2eb",
+  "id": "buildUnits_JSeditDet",
+  "unpublishedCollection": {
+    "name": "JSeditDet",
+    "pageId": "buildUnits",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "detRow",
+        "value": "{}"
+      },
+      {
+        "name": "isEditing",
+        "value": "false"
+      },
+      {
+        "name": "btnsNewVisible",
+        "value": "JSedit.insertEnable && !JSeditDet.isEditing && JSeditDet.detRow?.dateend === null && table2.updatedRows.length == 0"
+      }
+    ]
+  }
+}

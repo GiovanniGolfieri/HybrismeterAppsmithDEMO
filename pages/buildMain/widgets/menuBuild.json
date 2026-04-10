@@ -1,0 +1,138 @@
+{
+  "animateLoading": false,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}};\nfont-size: 15px;",
+  "bottomRow": 29,
+  "boxShadow": "none",
+  "buttonVariant": "TERTIARY",
+  "childStylesheet": {
+    "button": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButton2.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.menuItems.menuItemtz9qlrmw0f.onClick"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "groupButtons.groupButton1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton1.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.menuItems.menuItemtz9qlrmw0f.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.menuItems.menuItemw44ra965sa.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton2.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonbwv10e7zrq.onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.menuItems.menuItemtz9qlrmw0f.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.onClick"
+    }
+  ],
+  "groupButtons": {
+    "groupButton2": {
+      "buttonColor": "{{ appsmith.store.selectedButton2 === 'buildUnits' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "SIMPLE",
+      "iconAlign": "right",
+      "iconName": "home",
+      "id": "groupButton2",
+      "index": 0,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Unità immobiliari",
+      "menuItems": {},
+      "onClick": "{{storeValue('selectedButton2', 'buildUnits').then(() => {  navigateTo('buildUnits', {}, 'SAME_WINDOW');\n});}}",
+      "placement": "CENTER",
+      "widgetId": ""
+    },
+    "groupButtonh13yx9hukw": {
+      "buttonColor": "{{ appsmith.store.selectedButton2 === 'buildMeters' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "SIMPLE",
+      "iconAlign": "right",
+      "iconName": "dashboard",
+      "id": "groupButtonh13yx9hukw",
+      "index": 1,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": true,
+      "itemType": "BUTTON",
+      "label": "Misuratori",
+      "menuItems": {
+        "menuItemtz9qlrmw0f": {
+          "iconAlign": "right",
+          "id": "menuItemtz9qlrmw0f",
+          "index": 0,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "",
+          "onClick": "{{storeValue('selectedButtonAllocations', 'Set').then(() => {  navigateTo('AllocBasins', {}, 'SAME_WINDOW');\n});}}",
+          "widgetId": "3ktx9t711v"
+        }
+      },
+      "onClick": "{{storeValue('selectedButton2', 'buildMeters').then(() => {  navigateTo('buildMeters', {}, 'SAME_WINDOW');\n});}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "b5o1xp7b0h"
+    }
+  },
+  "isCanvas": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "0p7vl456xb",
+  "leftColumn": 0,
+  "minWidth": 450,
+  "mobileBottomRow": 40,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 13,
+  "mobileTopRow": 36,
+  "needsErrorInfo": false,
+  "orientation": "vertical",
+  "parentColumnSpace": 14.203125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 8,
+  "topRow": 8,
+  "type": "BUTTON_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "hg6e91z2pz",
+  "widgetName": "menuBuild"
+}

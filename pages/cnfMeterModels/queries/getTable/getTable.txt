@@ -1,0 +1,1 @@
+select typ_id,typ_descr,dtp_id,typ_brand,typ_model,typ_iotcode,typ_modeldescr,typ_picture from db_metertypes

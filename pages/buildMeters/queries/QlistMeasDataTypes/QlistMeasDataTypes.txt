@@ -1,0 +1,1 @@
+select dtp_id as value, dtp_shortdescr as label, dtp_shortdescr from loo_measdatatypes;

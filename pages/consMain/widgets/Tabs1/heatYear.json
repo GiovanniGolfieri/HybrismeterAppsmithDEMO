@@ -1,0 +1,125 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "allowScroll": false,
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 316,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "chartData": {
+    "usie7lyyy4": {
+      "data": [
+        {
+          "x": "Product1",
+          "y": 20000
+        },
+        {
+          "x": "Product2",
+          "y": 22000
+        },
+        {
+          "x": "Product3",
+          "y": 32000
+        }
+      ],
+      "seriesName": "2023"
+    }
+  },
+  "chartName": "Sales Report",
+  "chartType": "CUSTOM_ECHART",
+  "customEChartConfig": "{{ ((chartType) => ( \n\nheatACSconfig = {\n  rotate: 0,\n  align: 'center',\n  verticalAlign: 'top',\n  position: 'insideTop',\n  distance: 10,\n},\nlabelOption = {\n  show: true,\n  position: 'inside',\n  align: 'center',\n  verticalAlign: 'middle',\n  rotate: 0,\n  formatter: '{c}',\n  fontSize: 12,\n  rich: {\n    val: {}\n  }\n},\noption = {\n  tooltip: {\n    trigger: 'axis',\n    axisPointer: {\n      type: 'shadow'\n    }\n  },\n  grid: {\n    left: '5%',\n    right: '5%'\n  },\n  legend: {\n    data: ['Bagno', 'Sala', 'Ingresso', 'Cucina', 'Camera matrimoniale', 'Cameretta', 'ACS']\n  },\n  toolbox: {\n    show: true,\n    orient: 'vertical',\n    right: '1%',\n    top: 'center',\n    feature: {\n      mark: { show: true },\n      dataView: {\n        show: true,\n        readOnly: true,\n        title: 'Visualizza dati',\n        lang: ['Tabella dati', 'Chiudi']\n      },\n      magicType: { show: false },\n      restore: { show: true, title: 'Ricarica' },\n      saveAsImage: { show: true, title: 'Scarica immagine' }\n    }\n  },\n  xAxis: [\n    {\n      type: 'category',\n      axisTick: { show: false },\n      data: ['2020', '2021', '2022', '2023', '2024', '2025'],\n      axisLabel: {\n        interval: 0,\n        formatter: function (value, index) {\n          const totali = [6480, 6720, 6850, 6730, 12155, 8030];\n          return `{month|${value}}\\n[ {total|${totali[index]}} ]`;\n        },\n        rich: {\n          month: { fontWeight: 'normal' },\n          total: { color: '#1e3a8a', fontWeight: 'bold' }\n        }\n      }\n    }\n  ],\n  yAxis: [\n    {\n      type: 'value'\n    }\n  ],\n  series: [\n    {\n      name: 'Bagno',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [580, 620, 650, 615, 750, 397]\n    },\n    {\n      name: 'Sala',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [1120, 1150, 1180, 1160, 1539, 946]\n    },\n    {\n      name: 'Ingresso',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [890, 920, 950, 910, 1150, 567]\n    },\n    {\n      name: 'Cucina',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [820, 840, 860, 845, 950, 517]\n    },\n    {\n      name: 'Camera matrimoniale',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [690, 710, 730, 705, 840, 467]\n    },\n    {\n      name: 'Cameretta',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      emphasis: { focus: 'series' },\n      data: [740, 760, 780, 755, 850, 487]\n    },\n    {\n      name: 'ACS',\n      type: 'bar',\n      stack: 'totale',\n      label: labelOption,\n      color: '#000000',\n      emphasis: { focus: 'series' },\n      data: [1640, 1720, 1700, 1740, 4178, 3649]\n    }\n  ]\n}\n))(heatYear.chartType) }}",
+  "customFusionChartConfig": {
+    "dataSource": {
+      "chart": {
+        "alignCaptionWithCanvas": 1,
+        "canvasPadding": "0",
+        "caption": "Sales Report",
+        "captionAlignment": "center",
+        "captionFontColor": "#231F20",
+        "captionFontSize": "24",
+        "captionPadding": "20",
+        "chartBottomMargin": "10",
+        "chartLeftMargin": "20",
+        "chartRightMargin": "40",
+        "chartTopMargin": "10",
+        "labelFontColor": "#716e6e",
+        "labelFontSize": "12",
+        "legendIconAlpha": "100",
+        "legendIconBgAlpha": "100",
+        "legendIconSides": "4",
+        "legendPosition": "top",
+        "theme": "fusion",
+        "xAxisName": "Product Line",
+        "xAxisNameFontColor": "#716e6e",
+        "xAxisNameFontSize": "14",
+        "yAxisName": "Revenue($)",
+        "yAxisNameFontColor": "#716e6e",
+        "yAxisNameFontSize": "14",
+        "yAxisValueFontColor": "#716e6e",
+        "yAxisValueFontSize": "12"
+      },
+      "data": [
+        {
+          "label": "Product1",
+          "value": 20000
+        },
+        {
+          "label": "Product2",
+          "value": 22000
+        },
+        {
+          "label": "Product3",
+          "value": 32000
+        }
+      ]
+    },
+    "type": "column2d"
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "customEChartConfig"
+    }
+  ],
+  "dynamicPropertyPathList": [],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "olwpd2afjv",
+  "labelOrientation": "auto",
+  "leftColumn": 0,
+  "minWidth": 450,
+  "mobileBottomRow": 65,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 24,
+  "mobileTopRow": 33,
+  "needsErrorInfo": true,
+  "originalBottomRow": 316,
+  "originalTopRow": 272,
+  "parentColumnSpace": 17.3125,
+  "parentId": "x7sc7l4rby",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 63,
+  "showDataPointLabel": false,
+  "topRow": 272,
+  "type": "CHART_WIDGET",
+  "version": 1,
+  "widgetId": "vjnnp4y221",
+  "widgetName": "heatYear",
+  "xAxisName": "Product Line",
+  "yAxisName": "Revenue($)"
+}

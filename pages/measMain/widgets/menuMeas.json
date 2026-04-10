@@ -1,0 +1,135 @@
+{
+  "animateLoading": false,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}};\nfont-size: 15px;",
+  "bottomRow": 49,
+  "bottomRowBeforeCollapse": 49,
+  "boxShadow": "none",
+  "buttonVariant": "TERTIARY",
+  "childStylesheet": {
+    "button": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButton2.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton2.isVisible"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "groupButtons.groupButton8s0to079el.isVisible"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "groupButtons.groupButton1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton1.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.menuItems.menuItemtz9qlrmw0f.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.menuItems.menuItemw44ra965sa.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton2.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonh13yx9hukw.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonld4unii0n3.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonld4unii0n3.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton2.isVisible"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "groupButtons.groupButton8s0to079el.isVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    }
+  ],
+  "groupButtons": {
+    "groupButton2": {
+      "buttonColor": "{{ appsmith.store.selectedButton2 === 'allocNew' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "SIMPLE",
+      "iconAlign": "left",
+      "iconName": "add",
+      "id": "groupButton2",
+      "index": 1,
+      "isDisabled": false,
+      "isVisible": "{{(appsmith.store.grants & 0x10000400) === 0x10000400}}",
+      "label": "Inserisci",
+      "menuItems": {},
+      "onClick": "",
+      "placement": "CENTER",
+      "widgetId": ""
+    },
+    "groupButton8s0to079el": {
+      "buttonColor": "#231f20",
+      "buttonType": "SIMPLE",
+      "iconName": "cloud-upload",
+      "id": "groupButton8s0to079el",
+      "index": 0,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": "{{(appsmith.store.grants & 0x10000400) === 0x10000400}}",
+      "itemType": "BUTTON",
+      "label": "Importa",
+      "menuItems": {},
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "jz7rsjb5wb"
+    }
+  },
+  "isCanvas": false,
+  "isLoading": false,
+  "isVisible": "{{ \n  (appsmith.store.grants & 0x10000600) === 0x10000100 &&\n !!appsmith.store.selectedUIText \n}}",
+  "key": "0p7vl456xb",
+  "leftColumn": 0,
+  "minWidth": 450,
+  "mobileBottomRow": 40,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 13,
+  "mobileTopRow": 36,
+  "needsErrorInfo": false,
+  "orientation": "vertical",
+  "originalBottomRow": 49,
+  "originalTopRow": 36,
+  "parentColumnSpace": 14.203125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 8,
+  "topRow": 36,
+  "topRowBeforeCollapse": 36,
+  "type": "BUTTON_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "w8idre326h",
+  "widgetName": "menuMeas"
+}

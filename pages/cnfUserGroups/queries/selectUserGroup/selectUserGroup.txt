@@ -1,0 +1,2 @@
+select * from v_usergroup
+where grp_id ={{tbUsers.selectedRow.sbj_id}};

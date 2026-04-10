@@ -1,0 +1,85 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 19,
+  "boxShadow": "none",
+  "closeOnSelection": true,
+  "dateFormat": "DD / MM",
+  "datePickerType": "DATE_PICKER",
+  "defaultDate": "{{JSeditDet.detRow.bld_closingdate}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultDate"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "dateFormat"
+    },
+    {
+      "key": "defaultDate"
+    },
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "onDateSelected"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onDateSelected"
+    }
+  ],
+  "firstDayOfWeek": 0,
+  "isDisabled": "{{JSeditDet.detRow?.dateend !== null}}",
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "k4mz2w7pbl",
+  "label": "Chiusura contabile",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelStyle": "BOLD",
+  "labelTextSize": "1rem",
+  "labelTooltip": "Giorno e mese di chiusura contabile",
+  "labelWidth": 5,
+  "leftColumn": 49,
+  "maxDate": "2121-12-31T18:29:00.000Z",
+  "maxDynamicHeight": 9000,
+  "minDate": "1920-12-31T18:30:00.000Z",
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 38,
+  "mobileLeftColumn": 41,
+  "mobileRightColumn": 61,
+  "mobileTopRow": 31,
+  "needsErrorInfo": false,
+  "onDateSelected": "{{JSeditDet.setEditing();}}",
+  "originalBottomRow": 19,
+  "originalTopRow": 12,
+  "parentColumnSpace": 15.05682373046875,
+  "parentId": "sjn73cebkg",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 63,
+  "shortcuts": false,
+  "timePrecision": "minute",
+  "topRow": 12,
+  "type": "DATE_PICKER_WIDGET2",
+  "version": 2,
+  "widgetId": "jxcbay9tbh",
+  "widgetName": "dateClosing"
+}

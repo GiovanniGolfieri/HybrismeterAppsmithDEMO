@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_780ec5c8-91e5-4507-b33b-59fd1cb803c5",
+  "id": "_NewUser_accountJS",
+  "unpublishedCollection": {
+    "name": "accountJS",
+    "pageId": "_NewUser",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

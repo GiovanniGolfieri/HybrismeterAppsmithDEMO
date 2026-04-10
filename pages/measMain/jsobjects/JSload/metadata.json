@@ -1,0 +1,24 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_72268813-9c3a-447f-b114-09585a2ce6ee",
+  "id": "measMain_JSload",
+  "unpublishedCollection": {
+    "name": "JSload",
+    "pageId": "measMain",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "UIcount",
+        "value": "-1"
+      },
+      {
+        "name": "UIdata",
+        "value": "[]"
+      },
+      {
+        "name": "selectedUIIndex",
+        "value": "-1"
+      }
+    ]
+  }
+}

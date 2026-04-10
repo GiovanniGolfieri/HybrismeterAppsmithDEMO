@@ -1,0 +1,906 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "allowAddNewRow": false,
+  "animateLoading": true,
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 49,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "canFreezeColumn": false,
+  "childStylesheet": {
+    "button": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "editActions": {
+      "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "iconButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "menuButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "menuColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "columnOrder": [
+    "sbj_id",
+    "customColumn1",
+    "sbj_lastname",
+    "bld_state",
+    "sbj_fiscalcode",
+    "adm_id",
+    "site_adrline1",
+    "site_adrzipcode",
+    "site_adrcity",
+    "site_adrprovince",
+    "site_adrcountry",
+    "site_latitude",
+    "site_longitude",
+    "bld_activatedate",
+    "bld_code1",
+    "bld_note",
+    "sbj_description"
+  ],
+  "columnUpdatedAt": 1745598487212,
+  "columnWidthMap": {
+    "adm_id": 350,
+    "admin": 290,
+    "bld_activatedate": 138,
+    "bld_code1": 135.99999999999997,
+    "bld_id": 60,
+    "bld_name": 315,
+    "bld_state": 93,
+    "customColumn1": 60,
+    "sbj_fiscalcode": 155,
+    "sbj_id": 60,
+    "sbj_lastname": 351,
+    "site_adrcity": 269,
+    "site_adrline1": 337,
+    "site_adrprovince": 122,
+    "site_adrzipcode": 193,
+    "site_latitude": 130,
+    "site_longitude": 138
+  },
+  "customIsLoading": false,
+  "customIsLoadingValue": "",
+  "defaultPageSize": 0,
+  "defaultSelectedRowIndex": "{{table1.tableData.findIndex(row => row.sbj_id === appsmith.store.selectedBldID)\n}}",
+  "defaultSelectedRowIndices": [
+    0
+  ],
+  "delimiter": ";",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "primaryColumns.sbj_id.computedValue"
+    },
+    {
+      "key": "primaryColumns.sbj_lastname.computedValue"
+    },
+    {
+      "key": "primaryColumns.bld_state.computedValue"
+    },
+    {
+      "key": "primaryColumns.sbj_fiscalcode.computedValue"
+    },
+    {
+      "key": "primaryColumns.adm_id.computedValue"
+    },
+    {
+      "key": "primaryColumns.bld_code1.computedValue"
+    },
+    {
+      "key": "primaryColumns.site_adrline1.computedValue"
+    },
+    {
+      "key": "primaryColumns.site_adrzipcode.computedValue"
+    },
+    {
+      "key": "primaryColumns.site_adrcity.computedValue"
+    },
+    {
+      "key": "primaryColumns.site_adrprovince.computedValue"
+    },
+    {
+      "key": "primaryColumns.site_adrcountry.computedValue"
+    },
+    {
+      "key": "primaryColumns.site_latitude.computedValue"
+    },
+    {
+      "key": "primaryColumns.site_longitude.computedValue"
+    },
+    {
+      "key": "primaryColumns.bld_activatedate.computedValue"
+    },
+    {
+      "key": "primaryColumns.bld_note.computedValue"
+    },
+    {
+      "key": "primaryColumns.sbj_description.computedValue"
+    },
+    {
+      "key": "primaryColumns.sbj_lastname.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.bld_state.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.bld_state.selectOptions"
+    },
+    {
+      "key": "primaryColumns.sbj_fiscalcode.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.adm_id.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.adm_id.selectOptions"
+    },
+    {
+      "key": "primaryColumns.bld_code1.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_adrline1.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_adrzipcode.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_adrcity.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_adrprovince.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_adrcountry.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_latitude.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_longitude.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.bld_activatedate.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.customColumn1.buttonColor"
+    },
+    {
+      "key": "primaryColumns.customColumn1.borderRadius"
+    },
+    {
+      "key": "primaryColumns.customColumn1.boxShadow"
+    },
+    {
+      "key": "primaryColumns.customColumn1.isCellVisible"
+    },
+    {
+      "key": "primaryColumns.sbj_id.isCellVisible"
+    },
+    {
+      "key": "defaultSelectedRowIndex"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "primaryColumns.sbj_id.isCellVisible"
+    },
+    {
+      "key": "primaryColumns.sbj_lastname.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.bld_state.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.sbj_fiscalcode.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.adm_id.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.bld_code1.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_adrline1.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_adrzipcode.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_adrcity.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_adrprovince.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_adrcountry.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_latitude.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.site_longitude.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.bld_activatedate.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.customColumn1.onClick"
+    },
+    {
+      "key": "primaryColumns.customColumn1.isCellVisible"
+    },
+    {
+      "key": "onRowSelected"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onRowSelected"
+    },
+    {
+      "key": "primaryColumns.customColumn1.onClick"
+    }
+  ],
+  "enableClientSideSearch": true,
+  "flexVerticalAlignment": "start",
+  "horizontalAlignment": "LEFT",
+  "inlineEditingSaveOption": "CUSTOM",
+  "isLoading": false,
+  "isSortable": true,
+  "isVisible": true,
+  "isVisibleDownload": true,
+  "isVisibleFilters": false,
+  "isVisiblePagination": false,
+  "isVisibleSearch": true,
+  "key": "n6fjh68eos",
+  "label": "Data",
+  "leftColumn": 0,
+  "minWidth": 450,
+  "mobileBottomRow": 43,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 20,
+  "mobileTopRow": 15,
+  "needsErrorInfo": false,
+  "onRowSelected": "{{JSedit.changeBld(table1.selectedRow.sbj_id)}}",
+  "originalBottomRow": 49,
+  "originalTopRow": 4,
+  "parentColumnSpace": 14.212646484375,
+  "parentId": "878zizom7m",
+  "parentRowSpace": 10,
+  "primaryColumnId": "sbj_id",
+  "primaryColumns": {
+    "adm_id": {
+      "alias": "adm_id",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "select",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"adm_id\"])) :  currentRow[\"adm_id\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "adm_id",
+      "index": 4,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Amministratore",
+      "notation": "standard",
+      "originalId": "adm_id",
+      "selectOptions": "{{table1.processedTableData.map((currentRow, currentIndex) => ( QlistBldAdmins.data))}}",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "bld_activatedate": {
+      "alias": "bld_activatedate",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "date",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"bld_activatedate\"])) :  currentRow[\"bld_activatedate\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "firstDayOfWeek": "1",
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "bld_activatedate",
+      "index": 13,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Attivazione",
+      "notation": "standard",
+      "originalId": "bld_activatedate",
+      "outputFormat": "DD/MM/YYYY",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "bld_code1": {
+      "alias": "bld_code1",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"bld_code1\"])) :  currentRow[\"bld_code1\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "bld_code1",
+      "index": 5,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "CodExt",
+      "notation": "standard",
+      "originalId": "bld_code1",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "bld_note": {
+      "alias": "bld_note",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"bld_note\"])) :  currentRow[\"bld_note\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "bld_note",
+      "index": 14,
+      "isCellEditable": false,
+      "isCellVisible": false,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "bld_note",
+      "notation": "standard",
+      "originalId": "bld_note",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "bld_state": {
+      "alias": "bld_state",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "select",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"bld_state\"])) :  currentRow[\"bld_state\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "bld_state",
+      "index": 2,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Stato",
+      "notation": "standard",
+      "originalId": "bld_state",
+      "selectOptions": "{{table1.processedTableData.map((currentRow, currentIndex) => ( QlistBldStates.data))}}",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn1": {
+      "alias": " ",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "borderRadius": "{{table1.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "boxShadow": "{{table1.processedTableData.map((currentRow, currentIndex) => ( \"none\"))}}",
+      "buttonColor": "{{table1.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
+      "buttonStyle": "rgb(3, 179, 101)",
+      "buttonVariant": "TERTIARY",
+      "columnType": "iconButton",
+      "computedValue": "",
+      "currencyCode": "USD",
+      "customAlias": "",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "iconName": "trash",
+      "id": "customColumn1",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": " ",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "onClick": "{{JStable1.clickedRow = currentRow;  showModal(confirmModal.name);}}",
+      "originalId": "customColumn1",
+      "sticky": "left",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "sbj_description": {
+      "alias": "sbj_description",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"sbj_description\"])) :  currentRow[\"sbj_description\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "sbj_description",
+      "index": 15,
+      "isCellEditable": false,
+      "isCellVisible": false,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "sbj_description",
+      "notation": "standard",
+      "originalId": "sbj_description",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "sbj_fiscalcode": {
+      "alias": "sbj_fiscalcode",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"sbj_fiscalcode\"])) :  currentRow[\"sbj_fiscalcode\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "sbj_fiscalcode",
+      "index": 3,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Codice Fiscale",
+      "notation": "standard",
+      "originalId": "sbj_fiscalcode",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "sbj_id": {
+      "alias": "sbj_id",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"sbj_id\"])) :  currentRow[\"sbj_id\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "sbj_id",
+      "index": 0,
+      "isCellEditable": false,
+      "isCellVisible": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (appsmith.store.roleIDs.includes(0)|| appsmith.mode=='EDIT')) : appsmith.store.roleIDs.includes(0)|| appsmith.mode=='EDIT' })()}}",
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "ID",
+      "notation": "standard",
+      "originalId": "sbj_id",
+      "sticky": "left",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "sbj_lastname": {
+      "alias": "sbj_lastname",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"sbj_lastname\"])) :  currentRow[\"sbj_lastname\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "sbj_lastname",
+      "index": 1,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Nome",
+      "notation": "standard",
+      "onSubmit": "{{}}",
+      "originalId": "sbj_lastname",
+      "sticky": "left",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {
+        "errorMessage": "",
+        "isColumnEditableCellRequired": true
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "site_adrcity": {
+      "alias": "site_adrcity",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"site_adrcity\"])) :  currentRow[\"site_adrcity\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "site_adrcity",
+      "index": 8,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Città",
+      "notation": "standard",
+      "originalId": "site_adrcity",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "site_adrcountry": {
+      "alias": "site_adrcountry",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"site_adrcountry\"])) :  currentRow[\"site_adrcountry\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "site_adrcountry",
+      "index": 10,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Nazione",
+      "notation": "standard",
+      "originalId": "site_adrcountry",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "site_adrline1": {
+      "alias": "site_adrline1",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"site_adrline1\"])) :  currentRow[\"site_adrline1\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "site_adrline1",
+      "index": 6,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Indirizzo",
+      "notation": "standard",
+      "originalId": "site_adrline1",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "site_adrprovince": {
+      "alias": "site_adrprovince",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"site_adrprovince\"])) :  currentRow[\"site_adrprovince\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "site_adrprovince",
+      "index": 9,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Prov",
+      "notation": "standard",
+      "originalId": "site_adrprovince",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "site_adrzipcode": {
+      "alias": "site_adrzipcode",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"site_adrzipcode\"])) :  currentRow[\"site_adrzipcode\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "site_adrzipcode",
+      "index": 7,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "CAP",
+      "notation": "standard",
+      "originalId": "site_adrzipcode",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "site_latitude": {
+      "alias": "site_latitude",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"site_latitude\"])) :  currentRow[\"site_latitude\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "site_latitude",
+      "index": 11,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Latitudine",
+      "notation": "standard",
+      "originalId": "site_latitude",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "site_longitude": {
+      "alias": "site_longitude",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = table1.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"site_longitude\"])) :  currentRow[\"site_longitude\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "site_longitude",
+      "index": 12,
+      "isCellEditable": "{{table1.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Longitudine",
+      "notation": "standard",
+      "originalId": "site_longitude",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    }
+  },
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "searchKey": "",
+  "serverSidePaginationEnabled": false,
+  "showInlineEditingOptionDropdown": true,
+  "tableData": "{{JSedit.getBuildings.data}}",
+  "textSize": "0.875rem",
+  "topRow": 4,
+  "totalRecordsCount": 0,
+  "type": "TABLE_WIDGET_V2",
+  "version": 2,
+  "verticalAlignment": "CENTER",
+  "widgetId": "zue21elzvv",
+  "widgetName": "table1"
+}

@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_5725c0e0-caad-40e3-9e4b-4791cdf032db",
+  "id": "Alerts_JSInit",
+  "unpublishedCollection": {
+    "name": "JSInit",
+    "pageId": "Alerts",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

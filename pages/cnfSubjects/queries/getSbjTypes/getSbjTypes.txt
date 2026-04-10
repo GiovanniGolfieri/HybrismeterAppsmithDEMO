@@ -1,0 +1,1 @@
+select sbj_type as value, sbj_typedescr as label from loo_sbjTypes;

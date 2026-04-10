@@ -1,0 +1,2 @@
+select * from v_personsList
+	where sbj_ID not in (select sbj_ID from rel_unitsubject where uidet_rowid = {{appsmith.store.selectedUIID}})

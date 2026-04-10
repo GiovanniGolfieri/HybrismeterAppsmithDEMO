@@ -1,0 +1,1 @@
+select * from v_sbjcontacts where sbj_ID={{tbSubjects.selectedRow.sbj_id}};

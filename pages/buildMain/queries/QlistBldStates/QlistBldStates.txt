@@ -1,0 +1,1 @@
+SELECT st_descr as label, st_ID::text as value from loo_bldStates; 

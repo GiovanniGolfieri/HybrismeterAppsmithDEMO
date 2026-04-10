@@ -1,0 +1,5 @@
+select * from v_subjects;
+/*
+--limit {{tbSubjects.pageSize}}
+--offset {{tbSubjects.pageOffset}}
+*/

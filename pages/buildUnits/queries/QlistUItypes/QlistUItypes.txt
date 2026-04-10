@@ -1,0 +1,1 @@
+select ut_ID as value, ut_descr as label from loo_UIuserTypes;

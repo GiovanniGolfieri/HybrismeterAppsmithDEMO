@@ -1,0 +1,36 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_63de0783-d896-4899-a508-56de09ba837f",
+  "id": "buildMain_JStable2",
+  "unpublishedCollection": {
+    "name": "JStable2",
+    "pageId": "buildMain",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "primaryKey",
+        "value": "\"bmtr_id\""
+      },
+      {
+        "name": "selectedRow",
+        "value": "undefined"
+      },
+      {
+        "name": "clickedRow",
+        "value": "undefined"
+      },
+      {
+        "name": "isNewRow",
+        "value": "false"
+      },
+      {
+        "name": "isEdited",
+        "value": "false"
+      },
+      {
+        "name": "modifHidFields",
+        "value": "{}"
+      }
+    ]
+  }
+}

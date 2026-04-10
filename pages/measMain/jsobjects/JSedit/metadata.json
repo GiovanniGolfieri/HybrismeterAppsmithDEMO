@@ -1,0 +1,40 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_524d4f1d-2745-4faf-a176-25c67ba4fdd3",
+  "id": "measMain_JSedit",
+  "unpublishedCollection": {
+    "name": "JSedit",
+    "pageId": "measMain",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "fromList",
+        "value": "undefined"
+      },
+      {
+        "name": "fromLabel",
+        "value": "''"
+      },
+      {
+        "name": "icoPeriod",
+        "value": "\"lock\""
+      },
+      {
+        "name": "s2visible",
+        "value": "false"
+      },
+      {
+        "name": "WCmeters",
+        "value": "\"\""
+      },
+      {
+        "name": "WHmeters",
+        "value": "\"\""
+      },
+      {
+        "name": "HHmeters",
+        "value": "\"\""
+      }
+    ]
+  }
+}

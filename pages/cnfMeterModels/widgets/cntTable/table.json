@@ -1,0 +1,548 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "allowAddNewRow": false,
+  "animateLoading": true,
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 53,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "canFreezeColumn": false,
+  "childStylesheet": {
+    "button": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "editActions": {
+      "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "iconButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "menuButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "menuColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "columnOrder": [
+    "typ_id",
+    "customColumn1",
+    "typ_descr",
+    "dtp_id",
+    "typ_brand",
+    "typ_model",
+    "typ_iotcode",
+    "typ_modeldescr",
+    "typ_picture"
+  ],
+  "columnUpdatedAt": 1738425370515,
+  "columnWidthMap": {
+    "adm_id": 350,
+    "admin": 290,
+    "bld_activatedate": 138,
+    "bld_code1": 135.99999999999997,
+    "bld_id": 60,
+    "bld_name": 315,
+    "bld_state": 93,
+    "customColumn1": 60,
+    "dtp_id": 137,
+    "sbj_fiscalcode": 155,
+    "sbj_id": 60,
+    "sbj_lastname": 351,
+    "site_adrcity": 269,
+    "site_adrline1": 337,
+    "site_adrprovince": 122,
+    "site_adrzipcode": 193,
+    "site_latitude": 130,
+    "site_longitude": 138,
+    "typ_brand": 162,
+    "typ_descr": 336,
+    "typ_id": 60,
+    "typ_model": 292
+  },
+  "customIsLoading": false,
+  "customIsLoadingValue": "",
+  "defaultPageSize": 0,
+  "defaultSelectedRowIndex": "",
+  "defaultSelectedRowIndices": [
+    0
+  ],
+  "delimiter": ",",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "primaryColumns.customColumn1.buttonColor"
+    },
+    {
+      "key": "primaryColumns.customColumn1.borderRadius"
+    },
+    {
+      "key": "primaryColumns.customColumn1.boxShadow"
+    },
+    {
+      "key": "primaryColumns.typ_id.computedValue"
+    },
+    {
+      "key": "primaryColumns.typ_descr.computedValue"
+    },
+    {
+      "key": "primaryColumns.dtp_id.computedValue"
+    },
+    {
+      "key": "primaryColumns.typ_iotcode.computedValue"
+    },
+    {
+      "key": "primaryColumns.typ_brand.computedValue"
+    },
+    {
+      "key": "primaryColumns.typ_model.computedValue"
+    },
+    {
+      "key": "primaryColumns.typ_modeldescr.computedValue"
+    },
+    {
+      "key": "primaryColumns.typ_picture.computedValue"
+    },
+    {
+      "key": "primaryColumns.typ_id.isCellVisible"
+    },
+    {
+      "key": "primaryColumns.typ_descr.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.dtp_id.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.typ_brand.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.typ_model.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.typ_iotcode.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.customColumn1.isCellVisible"
+    },
+    {
+      "key": "primaryColumns.dtp_id.selectOptions"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "primaryColumns.customColumn1.onClick"
+    },
+    {
+      "key": "onRowSelected"
+    },
+    {
+      "key": "primaryColumns.typ_id.isCellVisible"
+    },
+    {
+      "key": "primaryColumns.typ_descr.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.dtp_id.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.typ_brand.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.typ_model.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.typ_iotcode.isCellEditable"
+    },
+    {
+      "key": "primaryColumns.customColumn1.isCellVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onRowSelected"
+    },
+    {
+      "key": "primaryColumns.customColumn1.onClick"
+    }
+  ],
+  "enableClientSideSearch": true,
+  "flexVerticalAlignment": "start",
+  "horizontalAlignment": "LEFT",
+  "inlineEditingSaveOption": "CUSTOM",
+  "isLoading": false,
+  "isSortable": true,
+  "isVisible": true,
+  "isVisibleDownload": true,
+  "isVisibleFilters": false,
+  "isVisiblePagination": false,
+  "isVisibleSearch": true,
+  "key": "n6fjh68eos",
+  "label": "Data",
+  "leftColumn": 0,
+  "minWidth": 450,
+  "mobileBottomRow": 43,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 20,
+  "mobileTopRow": 15,
+  "needsErrorInfo": false,
+  "onRowSelected": "{{ JSedit.selectedRow = table.selectedRow }}",
+  "originalBottomRow": 53,
+  "originalTopRow": 4,
+  "parentColumnSpace": 14.212646484375,
+  "parentId": "xunrntrvfx",
+  "parentRowSpace": 10,
+  "primaryColumnId": "sbj_id",
+  "primaryColumns": {
+    "customColumn1": {
+      "alias": " ",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "borderRadius": "{{table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.borderRadius.appBorderRadius)))}}",
+      "boxShadow": "{{table.processedTableData.map((currentRow, currentIndex) => ( \"none\"))}}",
+      "buttonColor": "{{table.processedTableData.map((currentRow, currentIndex) => ( (appsmith.theme.colors.primaryColor)))}}",
+      "buttonStyle": "rgb(3, 179, 101)",
+      "buttonVariant": "TERTIARY",
+      "columnType": "iconButton",
+      "computedValue": "",
+      "currencyCode": "USD",
+      "customAlias": "",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "LEFT",
+      "iconName": "trash",
+      "id": "customColumn1",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": "{{table.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": " ",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "onClick": "{{JSedit.clickedRow = currentRow;  showModal(confirmModal.name);}}",
+      "originalId": "customColumn1",
+      "sticky": "left",
+      "textSize": "1rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "dtp_id": {
+      "alias": "dtp_id",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "select",
+      "computedValue": "{{(() => { const tableData = table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"dtp_id\"])) :  currentRow[\"dtp_id\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "dtp_id",
+      "index": 2,
+      "isCellEditable": "{{table.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Tipo misura",
+      "notation": "standard",
+      "originalId": "dtp_id",
+      "selectOptions": "{{(() => { const tableData = table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (QlistMeasDataTypes.data)) : QlistMeasDataTypes.data })()}}",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "1rem",
+      "thousandSeparator": true,
+      "validation": {
+        "isColumnEditableCellRequired": true
+      },
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "typ_brand": {
+      "alias": "typ_brand",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"typ_brand\"])) :  currentRow[\"typ_brand\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "typ_brand",
+      "index": 4,
+      "isCellEditable": "{{table.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Marca",
+      "notation": "standard",
+      "originalId": "typ_brand",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "1rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "typ_descr": {
+      "alias": "typ_descr",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"typ_descr\"])) :  currentRow[\"typ_descr\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "typ_descr",
+      "index": 1,
+      "isCellEditable": "{{table.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Descrizione",
+      "notation": "standard",
+      "originalId": "typ_descr",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "1rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "typ_id": {
+      "alias": "typ_id",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"typ_id\"])) :  currentRow[\"typ_id\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "typ_id",
+      "index": 0,
+      "isCellEditable": false,
+      "isCellVisible": "{{table.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable || appsmith.mode == EDIT))}}",
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "ID",
+      "notation": "standard",
+      "originalId": "typ_id",
+      "sticky": "left",
+      "textColor": "",
+      "textSize": "1rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "typ_iotcode": {
+      "alias": "typ_iotcode",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"typ_iotcode\"])) :  currentRow[\"typ_iotcode\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "typ_iotcode",
+      "index": 3,
+      "isCellEditable": "{{table.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Codice IOT",
+      "notation": "standard",
+      "originalId": "typ_iotcode",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "1rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "typ_model": {
+      "alias": "typ_model",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"typ_model\"])) :  currentRow[\"typ_model\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "typ_model",
+      "index": 5,
+      "isCellEditable": "{{table.processedTableData.map((currentRow, currentIndex) => ( JSedit.editEnable))}}",
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": true,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Modello",
+      "notation": "standard",
+      "originalId": "typ_model",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "1rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "typ_modeldescr": {
+      "alias": "typ_modeldescr",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"typ_modeldescr\"])) :  currentRow[\"typ_modeldescr\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "typ_modeldescr",
+      "index": 6,
+      "isCellEditable": false,
+      "isCellVisible": false,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "typ_modeldescr",
+      "notation": "standard",
+      "originalId": "typ_modeldescr",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "1rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "typ_picture": {
+      "alias": "typ_picture",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"typ_picture\"])) :  currentRow[\"typ_picture\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "typ_picture",
+      "index": 7,
+      "isCellEditable": false,
+      "isCellVisible": false,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "typ_picture",
+      "notation": "standard",
+      "originalId": "typ_picture",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "1rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    }
+  },
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "searchKey": "",
+  "serverSidePaginationEnabled": false,
+  "showInlineEditingOptionDropdown": true,
+  "tableData": "{{getTable.data}}",
+  "textSize": "1rem",
+  "topRow": 4,
+  "totalRecordsCount": 0,
+  "type": "TABLE_WIDGET_V2",
+  "version": 2,
+  "verticalAlignment": "CENTER",
+  "widgetId": "cgcg3skgnq",
+  "widgetName": "table"
+}

@@ -1,0 +1,55 @@
+{
+  "animateLoading": true,
+  "borderRadius": "2 rem;\nfont-weight: bold;\nfont-size: 16px;",
+  "bottomRow": 47,
+  "boxShadow": "none",
+  "buttonColor": "#7f1d1d",
+  "buttonVariant": "SECONDARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [],
+  "dynamicPropertyPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconAlign": "right",
+  "iconName": "log-out",
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "05d7rwwd2f",
+  "leftColumn": 2,
+  "minWidth": 120,
+  "mobileBottomRow": 28,
+  "mobileLeftColumn": 24,
+  "mobileRightColumn": 40,
+  "mobileTopRow": 24,
+  "needsErrorInfo": false,
+  "onClick": "{{closeModal(ModalUser.name).then(() => {\n  navigateTo('_Login', {}, 'SAME_WINDOW');\n});}}",
+  "originalBottomRow": 50,
+  "originalTopRow": 46,
+  "parentColumnSpace": 5.6557861328125,
+  "parentId": "9bhvdna2yc",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 61,
+  "text": "Esci",
+  "topRow": 43,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "t9jlcu4yz8",
+  "widgetName": "btnExit"
+}

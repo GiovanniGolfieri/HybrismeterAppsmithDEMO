@@ -1,0 +1,75 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "autoFocus": false,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 60,
+  "boxShadow": "none",
+  "defaultText": "{{table1.selectedRow.sbj_description}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultText"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "onTextChanged"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onTextChanged"
+    }
+  ],
+  "iconAlign": "left",
+  "inputType": "TEXT",
+  "isDisabled": "{{!JSedit.editEnable}}",
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "1h826iqnfi",
+  "label": "Descrizione",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelStyle": "",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 63,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 20,
+  "mobileTopRow": 56,
+  "needsErrorInfo": false,
+  "onTextChanged": "{{ \nJStable1.setIsEdited();\nJStable1.updHidField(table1.selectedRow.sbj_id ? table1.selectedRow.sbj_id : \"NEW\", \"sbj_description\", InputDescr.text)\n}}",
+  "originalBottomRow": 60,
+  "originalTopRow": 52,
+  "parentColumnSpace": 15.706787109375,
+  "parentId": "mdlkchpv99",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "resetOnSubmit": false,
+  "responsiveBehavior": "fill",
+  "rightColumn": 30,
+  "showStepArrows": false,
+  "topRow": 52,
+  "type": "INPUT_WIDGET_V2",
+  "version": 2,
+  "widgetId": "84bvb2z4jm",
+  "widgetName": "InputDescr"
+}

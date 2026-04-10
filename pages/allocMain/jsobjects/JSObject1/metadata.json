@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_6fd9598a-ad00-4b33-a5dc-00d0f0d9c9e2",
+  "id": "allocMain_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "allocMain",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}

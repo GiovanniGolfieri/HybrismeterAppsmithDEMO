@@ -1,0 +1,1 @@
+select dbGetUserUIs ({{appsmith.store.user}}, '{{this.params.p_body}}');

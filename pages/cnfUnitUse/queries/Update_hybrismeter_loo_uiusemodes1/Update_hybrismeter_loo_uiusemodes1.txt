@@ -1,0 +1,1 @@
+UPDATE hybrismeter.loo_uiusemodes SET "tb_info"= '{{Table1.updatedRow.tb_info}}', "um_acron"= '{{Table1.updatedRow.um_acron}}', "um_description"= '{{Table1.updatedRow.um_description}}', "um_facilited"= '{{Table1.updatedRow.um_facilited}}', "um_permember"= '{{Table1.updatedRow.um_permember}}' WHERE "um_id"= {{Table1.updatedRow.um_id}};

@@ -1,0 +1,28 @@
+{
+  "gitSyncId": "673f1b4d25b5f53f7c6b6127_9573b813-0daa-4bd3-a5e0-530cc4012f4f",
+  "id": "cnfUserGroups_JSeditUsers",
+  "unpublishedCollection": {
+    "name": "JSeditUsers",
+    "pageId": "cnfUserGroups",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "editEnable",
+        "value": "(appsmith.store.grants & 0x1000) > 0"
+      },
+      {
+        "name": "selectedRow",
+        "value": "0"
+      },
+      {
+        "name": "clickedRow",
+        "value": "0"
+      },
+      {
+        "name": "isNewRow",
+        "value": "false"
+      }
+    ]
+  }
+}

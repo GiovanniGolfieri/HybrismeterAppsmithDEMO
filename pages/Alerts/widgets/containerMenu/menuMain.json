@@ -1,0 +1,227 @@
+{
+  "animateLoading": false,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}};\nfont-weight: bold;\nfont-size: 16px;",
+  "bottomRow": 4,
+  "boxShadow": "none",
+  "buttonVariant": "TERTIARY",
+  "childStylesheet": {
+    "button": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "groupButtons.groupButton1ykg40kvyd.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton1.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonbwv10e7zrq.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonpbhnubxldp.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtond09pyj0z3i.buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButtonpbhnubxldp.isVisible"
+    },
+    {
+      "key": "groupButtons.groupButtonbwv10e7zrq.isVisible"
+    },
+    {
+      "key": "groupButtons.groupButtond09pyj0z3i.isVisible"
+    },
+    {
+      "key": "groupButtons.groupButton1ykg40kvyd.isVisible"
+    },
+    {
+      "key": "groupButtons.groupButton1.isVisible"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "groupButtons.groupButton1ykg40kvyd.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonbwv10e7zrq.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonpbhnubxldp.iconName"
+    },
+    {
+      "key": "groupButtons.groupButtonpbhnubxldp.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonbwv10e7zrq.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton1ykg40kvyd.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton1.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonpbhnubxldp.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtond09pyj0z3i.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtond09pyj0z3i.onClick"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButtonpbhnubxldp.isVisible"
+    },
+    {
+      "key": "groupButtons.groupButtonbwv10e7zrq.isVisible"
+    },
+    {
+      "key": "groupButtons.groupButtond09pyj0z3i.isVisible"
+    },
+    {
+      "key": "groupButtons.groupButton1ykg40kvyd.isVisible"
+    },
+    {
+      "key": "groupButtons.groupButton1.isVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "groupButtons.groupButton1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonpbhnubxldp.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton1ykg40kvyd.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonbwv10e7zrq.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtond09pyj0z3i.onClick"
+    }
+  ],
+  "groupButtons": {
+    "groupButton1": {
+      "buttonColor": "{{ appsmith.store.selectedButton === 'consMain' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "SIMPLE",
+      "iconAlign": "left",
+      "iconName": "chart",
+      "id": "groupButton1",
+      "index": 4,
+      "isDisabled": false,
+      "isVisible": "{{(appsmith.store.grants & 0x00000100) >0 }}",
+      "label": "CONSUMI",
+      "menuItems": {},
+      "onClick": "{{storeValue('selectedButton', 'consMain').then(() => {\n  navigateTo('consMain', {}, 'SAME_WINDOW');\n});}}",
+      "placement": "CENTER",
+      "widgetId": ""
+    },
+    "groupButton1ykg40kvyd": {
+      "buttonColor": "{{ appsmith.store.selectedButton === 'measMain' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "SIMPLE",
+      "iconAlign": "left",
+      "iconName": "array-numeric",
+      "id": "groupButton1ykg40kvyd",
+      "index": 3,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": "{{(appsmith.store.grants & 0x00000100) >0 }}",
+      "itemType": "BUTTON",
+      "label": "LETTURE",
+      "menuItems": {},
+      "onClick": "{{storeValue('selectedButton', 'measMain').then(() => {\n  navigateTo('measMain', {}, 'SAME_WINDOW');\n});}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "zncy94tn3l"
+    },
+    "groupButtonbwv10e7zrq": {
+      "buttonColor": "{{ appsmith.store.selectedButton === 'buildMain' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "SIMPLE",
+      "iconName": "home",
+      "id": "groupButtonbwv10e7zrq",
+      "index": 1,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": "{{(appsmith.store.grants & 0x00006000) >0 }}",
+      "itemType": "BUTTON",
+      "label": "STABILI",
+      "menuItems": {},
+      "onClick": "{{storeValue('selectedButton2','buildMain');\nstoreValue('selectedButton', 'buildMain').then(() => {\n  navigateTo('buildMain', {}, 'SAME_WINDOW');\n});}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "a5g4vspnff"
+    },
+    "groupButtond09pyj0z3i": {
+      "buttonColor": "{{ appsmith.store.selectedButton === 'Gmap' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "SIMPLE",
+      "iconName": "map-marker",
+      "id": "groupButtond09pyj0z3i",
+      "index": 2,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": "{{(appsmith.store.grants & 0x30000000) >0 }}",
+      "itemType": "BUTTON",
+      "label": "MAPPA",
+      "menuItems": {},
+      "onClick": "{{storeValue('selectedButton', 'Gmap').then(() => {\n  navigateTo('Gmap', {}, 'SAME_WINDOW');\n});}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "2n39uwuyy4"
+    },
+    "groupButtonpbhnubxldp": {
+      "buttonColor": "{{ appsmith.store.selectedButton === 'allocMain' ? appsmith.theme.colors.primaryColor : 'black'\n}}",
+      "buttonType": "SIMPLE",
+      "iconName": "git-repo",
+      "id": "groupButtonpbhnubxldp",
+      "index": 0,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": "{{(appsmith.store.grants & 0x00010000) >0 }}",
+      "itemType": "BUTTON",
+      "label": "RIPARTI",
+      "menuItems": {},
+      "onClick": "{{storeValue('selectedButton2','allocMain');\nstoreValue('selectedButton', 'allocMain').then(() => {\n  navigateTo('allocMain', {}, 'SAME_WINDOW');\n});}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "1m4alkt81i"
+    }
+  },
+  "isCanvas": false,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "odvcc2pj2w",
+  "leftColumn": 10,
+  "minWidth": 450,
+  "mobileBottomRow": 4,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 24,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "orientation": "horizontal",
+  "parentColumnSpace": 16.03125,
+  "parentId": "ei0858pxgv",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 54,
+  "topRow": 0,
+  "type": "BUTTON_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "s80fbeyhxp",
+  "widgetName": "menuMain"
+}

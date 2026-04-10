@@ -1,0 +1,48 @@
+{
+  "animateLoading": false,
+  "borderRadius": "0.8rem\n",
+  "bottomRow": 5,
+  "boxShadow": "none",
+  "defaultImage": "https://assets.appsmith.com/widgets/default.png",
+  "dynamicBindingPathList": [],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "enableDownload": false,
+  "enableRotation": false,
+  "flexVerticalAlignment": "start",
+  "image": "https://i.postimg.cc/434LvqsG/Hybris-Meter-Logo.png",
+  "imageShape": "RECTANGLE",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "ppa6ayhpo3",
+  "leftColumn": 0,
+  "maxZoomLevel": 1,
+  "mobileBottomRow": 26,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 11,
+  "mobileTopRow": 14,
+  "needsErrorInfo": false,
+  "objectFit": "contain",
+  "onClick": "{{ \n  (appsmith.store.grants & 0x10000000) >0 ? \n  storeValue('selectedButton', '_Dashboard')\n      .then(() => navigateTo('_Dashboard', {}, 'SAME_WINDOW')) : null;\n}}",
+  "parentColumnSpace": 17.9375,
+  "parentId": "hbw9ah98gj",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 9,
+  "topRow": 0,
+  "type": "IMAGE_WIDGET",
+  "version": 1,
+  "widgetId": "5ho2qxbrwa",
+  "widgetName": "imgLogo"
+}
